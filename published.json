@@ -882,5 +882,20 @@
     "factCount": 9,
     "sourceCount": 4,
     "date": "2026-12-13T22:06:07.126Z"
+  },
+  {
+    "topic": "Xcode 27.3 adds GitHub Copilot support, expanding agentic coding tools",
+    "area": "AI coding assistant",
+    "title": "Xcode 27.3 adds GitHub Copilot support, expanding agentic coding tools",
+    "id": "2725884290819151469",
+    "url": "https://anujrortech.blogspot.com/2026/12/xcode-273-adds-github-copilot-support.html",
+    "status": "live",
+    "photoIds": [
+      "pixabay_1867761",
+      "pixabay_10446357"
+    ],
+    "factCount": 11,
+    "sourceCount": 4,
+    "date": "2026-12-15T02:26:33.334Z"
   }
 ]
