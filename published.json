@@ -897,5 +897,21 @@
     "factCount": 11,
     "sourceCount": 4,
     "date": "2026-12-15T02:26:33.334Z"
+  },
+  {
+    "topic": "Self‑hosting n8n with Docker for secure automation",
+    "area": "Tech",
+    "title": "Self‑hosting n8n with Docker for secure automation: A step‑by‑step guide",
+    "id": "1340951736761322738",
+    "url": "https://anujrortech.blogspot.com/2026/12/selfhosting-n8n-with-docker-for-secure.html",
+    "status": "live",
+    "photoIds": [
+      "pLZBLmfL5-I",
+      "l70397AVgCI",
+      "8zB4P0eafrs"
+    ],
+    "factCount": 10,
+    "sourceCount": 4,
+    "date": "2026-12-16T02:37:47.446Z"
   }
 ]
