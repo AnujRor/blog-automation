@@ -913,5 +913,21 @@
     "factCount": 10,
     "sourceCount": 4,
     "date": "2026-12-16T02:37:47.446Z"
+  },
+  {
+    "topic": "How to self‑host n8n with Docker",
+    "area": "Tech",
+    "title": "How to self‑host n8n with Docker: Step‑by‑step guide",
+    "id": "880267544019210651",
+    "url": "https://anujrortech.blogspot.com/2026/12/how-to-selfhost-n8n-with-docker.html",
+    "status": "live",
+    "photoIds": [
+      "Li6MH3rfyPo",
+      "HjBOmBPbi9k",
+      "glRqyWJgUeY"
+    ],
+    "factCount": 8,
+    "sourceCount": 4,
+    "date": "2026-12-16T17:31:42.296Z"
   }
 ]
