@@ -1165,5 +1165,19 @@
     "factCount": 12,
     "sourceCount": 4,
     "date": "2027-01-01T15:16:32.058Z"
+  },
+  {
+    "topic": "DeepSeek 552‑billion‑parameter model runs on RTX 3060 via streaming from SSD",
+    "area": "AI",
+    "title": "DeepSeek 552‑billion‑parameter model runs on RTX 3060 via streaming from SSD",
+    "id": "6991189475878738745",
+    "url": "https://anujrortech.blogspot.com/2027/01/deepseek-552billionparameter-model-runs.html",
+    "status": "live",
+    "photoIds": [
+      "KHSPGJ3zP0M"
+    ],
+    "factCount": 9,
+    "sourceCount": 4,
+    "date": "2027-01-02T14:00:29.151Z"
   }
 ]
